@@ -8,7 +8,7 @@ authors:
     given-names: "Sergey Vyacheslavovich"
     orcid: "https://orcid.org/0000-0002-5237-4464"
     affiliation: "Peoples' Friendship University of Russia (RUDN)"
-repository-code: "https://github.com/voodoo2serg/syntetic_content"
+repository-code: "https://github.com/voodoo2serg/synthetic_content"
 license: "CC-BY-4.0"
 keywords:
   - "synthetic content"

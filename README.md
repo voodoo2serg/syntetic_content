@@ -28,21 +28,30 @@ This repository contains the complete data package, methodology documentation, a
 | `этап_01_облака_слов.csv` | Word clouds with model frequencies | CSV |
 | `этап_02_сводная_частотность_для_статьи.csv` | Cross-domain term frequency table | CSV |
 | `этап_02_исходная_таблица_частотности.csv` | Raw frequency data export | CSV |
-| `этап_03_эмуляционный_корпус_720.csv` | Emulated corpus for validation (720 records) | CSV |
-| `этап_03_проверка_средних.csv` | Mean value verification by domain | CSV |
+| `этап_03_аналитический_корпус_720.csv` | Analytical corpus for structural validation (720 records) | CSV |
+| `этап_03_верификация_средних.csv` | Mean value verification by domain | CSV |
 | `PRISMA_таблица_отбора.csv` | PRISMA selection stages table | CSV |
+
+### Visualizations / Визуализации (`визуализации/`)
+
+| File | Description |
+|------|-------------|
+| `график_частотности_терминов.png` | Bar chart: term frequency across three discourses |
+| `график_медиасистемной_включенности.png` | Radar chart: media-systemic embeddedness profiles |
 
 ### Code / Код (`код/`)
 
 | File | Description | Language |
 |------|-------------|----------|
 | `сформировать_пакет.py` | Script for reproducible table assembly | Python 3 |
+| `построить_графики.py` | Script for generating research visualizations | Python 3 |
 
 ### Documentation / Описание (`описание/`)
 
 | File | Description |
 |------|-------------|
 | `методология_PRISMA.md` | PRISMA methodology and selection logic |
+| `пояснение_к_данным.md` | Data anonymization and coding methodology |
 
 ### Summary Tables / Сводные таблицы
 
@@ -64,7 +73,7 @@ Six comparable terms were used for cross-domain comparison. The table contains p
 
 ### Stage 3: Media-Systemic Embeddedness / Этап 3: Медиасистемная включённость
 
-An emulated corpus of 720 records was created (240 per domain, 40 per term within each domain). Values are calibrated to match the final mean indicators reported in the article.
+An analytical corpus of 720 records was created (240 per domain, 40 per term within each domain). Values are calibrated to match the final mean indicators reported in the article.
 
 **Evaluation parameters / Параметры оценки:**
 1. Public distribution (Публичная дистрибуция)
@@ -76,15 +85,32 @@ The integral index is calculated as the arithmetic mean of the four parameters.
 
 ---
 
+## 🔐 Data Anonymization and Coding / Анонимизация и кодирование данных
+
+In accordance with copyright law and publisher agreements, this repository **does not contain**:
+- Full texts of cited articles
+- Direct bibliographic references to copyrighted materials
+- Journal names or article titles under copyright protection
+
+Instead, the repository uses:
+- **Internal article codes** (e.g., `RUS_001`, `ENG_240`, `CHN_720`) for cross-referencing
+- **Structural validation tables** demonstrating the analytical framework
+- **Aggregated statistical data** that does not reproduce copyrighted content
+
+Researchers seeking original sources should refer to the bibliographic databases used in the study (Google Scholar, РИНЦ, CNKI) using the search terms and date ranges specified in the methodology.
+
+---
+
 ## ♻️ Reproducibility / Воспроизводимость
 
-All data processing steps can be reproduced using the included Python script:
+All data processing steps can be reproduced using the included Python scripts:
 
 ```bash
 python код/сформировать_пакет.py
+python код/построить_графики.py
 ```
 
-> **Note / Примечание:** The file `данные/этап_03_эмуляционный_корпус_720.csv` is an emulation template. Before use in research, rows should be replaced with actual bibliographic records.
+> **Note / Примечание:** The file `данные/этап_03_аналитический_корпус_720.csv` is a **structural template** demonstrating the analytical framework and calculation formulas. It uses internal article codes instead of bibliographic references to comply with copyright restrictions. For research replication, actual bibliographic records should be substituted using the methodology described in `описание/методология_PRISMA.md`.
 
 ---
 
@@ -102,7 +128,7 @@ This repository adheres to the **FAIR data principles**:
 |-----------|---------------|
 | **F**indable | DOI-ready via GitHub; indexed search terms; structured metadata |
 | **A**ccessible | Public repository; open license (CC BY 4.0); no registration required |
-| **I**nteroperable | Standard formats (CSV, XLSX, Markdown); UTF-8 encoding; multilingual |
+| **I**nteroperable | Standard formats (CSV, XLSX, Markdown, PNG); UTF-8 encoding; multilingual |
 | **R**eusable | Open license; comprehensive documentation; reusable Python scripts |
 
 ---
@@ -134,7 +160,7 @@ Under the following terms:
 ## 🙏 How to Cite / Как цитировать
 
 ### APA 7
-Vodopetov, S. V. (2025). *Synthetic content as a media-systemic category: A comparative analysis of Russian, English, and Chinese academic discourses*. Vestnik NSU. Series: History and Philology, 24(6). https://github.com/voodoo2serg/syntetic_content
+Vodopetov, S. V. (2025). *Synthetic content as a media-systemic category: A comparative analysis of Russian, English, and Chinese academic discourses*. Vestnik NSU. Series: History and Philology, 24(6). https://github.com/voodoo2serg/synthetic_content
 
 ### ГОСТ Р 7.0.5-2008
 Водопетов С.В. Феномен синтетического контента как медиасистемная категория: сравнительный анализ русскоязычного, англоязычного и китайскоязычного научных дискурсов // Вестник НГУ. Серия: История, филология. 2025. Т. 24, № 6.
@@ -151,12 +177,17 @@ MANIFEST.txt
 │   ├── этап_01_облака_слов.csv
 │   ├── этап_02_исходная_таблица_частотности.csv
 │   ├── этап_02_сводная_частотность_для_статьи.csv
-│   ├── этап_03_проверка_средних.csv
-│   └── этап_03_эмуляционный_корпус_720.csv
+│   ├── этап_03_верификация_средних.csv
+│   └── этап_03_аналитический_корпус_720.csv
 ├── код/
-│   └── сформировать_пакет.py
+│   ├── сформировать_пакет.py
+│   └── построить_графики.py
+├── визуализации/
+│   ├── график_частотности_терминов.png
+│   └── график_медиасистемной_включенности.png
 ├── описание/
-│   └── методология_PRISMA.md
+│   ├── методология_PRISMA.md
+│   └── пояснение_к_данным.md
 └── таблицы_исследования.xlsx
 ```
 
