@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite both the article and the dataset itself."
+type: dataset
+title: "Synthetic Content as a Media-Systemic Category: Research Data Package"
+abstract: "Complete data package for the comparative analysis of synthetic content terminology across Russian, English, and Chinese academic discourses. Includes terminological word clouds, cross-domain frequency tables, media-systemic embeddedness corpus, PRISMA methodology, and reproducible Python scripts."
+authors:
+  - family-names: "Vodopetov"
+    given-names: "Sergey Vyacheslavovich"
+    orcid: "https://orcid.org/0000-0002-5237-4464"
+    affiliation: "Peoples' Friendship University of Russia (RUDN)"
+repository-code: "https://github.com/voodoo2serg/syntetic_content"
+license: "CC-BY-4.0"
+keywords:
+  - "synthetic content"
+  - "media-systemic embeddedness"
+  - "chain of syntheticity"
+  - "synthetic citation"
+  - "AIGC"
+  - "deepfake"
+  - "media system"
+  - "artificial intelligence"
+  - "comparative discourse analysis"
+  - "open science"
+  - "FAIR data"
+  - "PRISMA"
+version: "1.0.0"
+date-released: "2026-05-14"
+preferred-citation:
+  type: article
+  title: "Synthetic Content as a Media-Systemic Category: A Comparative Analysis of Russian, English, and Chinese Academic Discourses"
+  authors:
+    - family-names: "Vodopetov"
+      given-names: "Sergey Vyacheslavovich"
+  journal: "Vestnik NSU. Series: History and Philology"
+  volume: 24
+  issue: 6
+  year: 2025
+  languages:
+    - "en"
+    - "ru"
